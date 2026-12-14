@@ -1,0 +1,8 @@
+{
+  "service_code": "03",
+  "service_name": "Oftalmologa (acu ārsta) konsultācija",
+  "city": "Daugavpils",
+  "exclude_specialists": [],
+  "fail_alert_after_runs": 6,
+  "daily_heartbeat_hour": 9
+}
