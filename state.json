@@ -3,21 +3,12 @@
   "current": [
     {
       "address": "Varšavas iela 43a, Daugavpils",
-      "doctor": "Tjurina Marina",
+      "doctor": "Bjalkovskis Artūrs",
       "institution": "Dinas, VCA veselības klīnika",
-      "key": "14|mfc0p4cQm7uajl4|2026-12-16T11:45:00.000000Z",
-      "note": "Pieņem pacientus no 16 gadu vecuma.",
+      "key": "14|mfBVpUQv5pivTCw|2026-12-17T15:40:00.000000Z",
+      "note": "",
       "url": "https://eveselibaspunkts.lv/lv/Booking/AvailableTimeSlots?InstitutionCode=14&ServiceCode=03",
-      "when": "2026-12-16 13:45"
-    },
-    {
-      "address": "Arhitektu iela 12, Daugavpils",
-      "doctor": "Smirnovs Marks",
-      "institution": "Olvi, VCA veselības klīnika",
-      "key": "3|mwkD2dDptCWfrHA|2026-12-19T08:00:00.000000Z",
-      "note": "Pieņem pacientus no 16 gadu vecuma.",
-      "url": "https://eveselibaspunkts.lv/lv/Booking/AvailableTimeSlots?InstitutionCode=3&ServiceCode=03",
-      "when": "2026-12-19 10:00"
+      "when": "2026-12-17 17:40"
     }
   ],
   "fail_streak": 0,
