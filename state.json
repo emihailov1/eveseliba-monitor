@@ -1,16 +1,6 @@
 {
   "broken_alert_sent": false,
-  "current": [
-    {
-      "address": "Varšavas iela 43a, Daugavpils",
-      "doctor": "Bjalkovskis Artūrs",
-      "institution": "Dinas, VCA veselības klīnika",
-      "key": "14|mfBVpUQv5pivTCw|2026-12-17T15:40:00.000000Z",
-      "note": "",
-      "url": "https://eveselibaspunkts.lv/lv/Booking/AvailableTimeSlots?InstitutionCode=14&ServiceCode=03",
-      "when": "2026-12-17 17:40"
-    }
-  ],
+  "current": [],
   "fail_streak": 0,
   "last_error": null,
   "last_heartbeat": null,
