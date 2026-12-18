@@ -1,6 +1,16 @@
 {
   "broken_alert_sent": false,
-  "current": [],
+  "current": [
+    {
+      "address": "Arhitektu iela 12, Daugavpils",
+      "doctor": "Smirnovs Marks",
+      "institution": "Olvi, VCA veselības klīnika",
+      "key": "3|mwkD2dDptCWfrHA|2026-12-19T08:15:00.000000Z",
+      "note": "Pieņem pacientus no 16 gadu vecuma.",
+      "url": "https://eveselibaspunkts.lv/lv/Booking/AvailableTimeSlots?InstitutionCode=3&ServiceCode=03",
+      "when": "2026-12-19 10:15"
+    }
+  ],
   "fail_streak": 0,
   "last_error": null,
   "last_heartbeat": null,
