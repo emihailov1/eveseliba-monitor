@@ -5,10 +5,10 @@
       "address": "Varšavas iela 43a, Daugavpils",
       "doctor": "Bjalkovskis Artūrs",
       "institution": "Dinas, VCA veselības klīnika",
-      "key": "14|mfBVpUQv5pivTCw|2026-12-30T14:20:00.000000Z",
+      "key": "14|mfBVpUQv5pivTCw|2027-01-08T15:00:00.000000Z",
       "note": "",
       "url": "https://eveselibaspunkts.lv/lv/Booking/AvailableTimeSlots?InstitutionCode=14&ServiceCode=03",
-      "when": "2026-12-30 16:20"
+      "when": "2027-01-08 17:00"
     }
   ],
   "fail_streak": 0,
@@ -18,6 +18,7 @@
   "watching": [
     "Daugavpils reģionālā slimnīca (Vasarnīcu iela 20, Daugavpils)",
     "Dinas, VCA veselības klīnika (Varšavas iela 43a, Daugavpils)",
-    "Olvi, VCA veselības klīnika (Arhitektu iela 12, Daugavpils)"
+    "Olvi, VCA veselības klīnika (Arhitektu iela 12, Daugavpils)",
+    "Poliklīnika, Daugavpils reģionālā slimnīca (Viestura iela 5, Daugavpils, LV-5401)"
   ]
 }
